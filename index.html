@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Survey Form</h1>
+        <p class="subtitle">Let us know how we can improve freeCodeCamp</p>
+
+        <form>
+
+            <label>Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your Email" required>
+
+            <label>Age</label>
+            <input type="number" placeholder="Age">
+
+            <label>Which option best describes your current role?</label>
+            <select>
+                <option>Student</option>
+                <option>Full-time Job</option>
+                <option>Full-time Learner</option>
+                <option>Prefer not to say</option>
+                <option>Other</option>
+            </select>
+
+            <label>How likely is it that you would recommend freeCodeCamp to a friend?</label>
+            <div class="radio-group">
+                <label><input type="radio" name="recommend"> Definitely</label>
+                <label><input type="radio" name="recommend"> Maybe</label>
+                <label><input type="radio" name="recommend"> Not sure</label>
+            </div>
+
+            <label>What do you like most in FCC:</label>
+            <select>
+                <option>Select an option</option>
+                <option>Challenges</option>
+                <option>Projects</option>
+                <option>Community</option>
+                <option>Open Source</option>
+            </select>
+
+            <label>Things that should be improved in the future <br> (Check all that apply)</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox"> Front-end Projects</label>
+                <label><input type="checkbox"> Back-end Projects</label>
+                <label><input type="checkbox"> Data Visualization</label>
+            </div>
+
+            <button type="submit">Submit</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
